@@ -1,5 +1,5 @@
 ---
-title: "05 Dělení mnohočlenů"
+title: "Dělení mnohočlenů"
 order: 11
 source: "mat/05 Dělení mnohočlenů.pdf"
 ---

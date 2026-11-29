@@ -1,5 +1,5 @@
 ---
-title: "40 Oko jako optická soustava, optické přístroje"
+title: "Oko jako optická soustava, optické přístroje"
 source: "FYZIKA-maturitní otázky/40 Oko jako optická soustava, optické přístroje.docx"
 ---
 <img src="/images/content/fyzika/40-oko-jako-opticka-soustava-opticke-pristroje/01.webp" alt="PP_oko" width="324" loading="lazy" decoding="async">Oko

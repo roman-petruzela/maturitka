@@ -1,5 +1,5 @@
 ---
-title: "38 Optika úvod a geom. optika"
+title: "Optika – úvod a geometrická optika"
 source: "FYZIKA-maturitní otázky/38 Optika - úvod a geom. optika.docx"
 ---
 Optika obecně

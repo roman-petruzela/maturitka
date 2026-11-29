@@ -1,5 +1,5 @@
 ---
-title: "39 geometrická optika"
+title: "Geometrická optika"
 source: "FYZIKA-maturitní otázky/39 geometrická optika.docx"
 ---
 Obecné

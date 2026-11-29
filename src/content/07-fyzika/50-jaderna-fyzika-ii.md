@@ -1,5 +1,5 @@
 ---
-title: "50 Jaderná fyzika II"
+title: "Jaderná fyzika II"
 source: "FYZIKA-maturitní otázky/50 Jaderná fyzika II.docx"
 ---
 Zákony zachování při jaderných reakcích

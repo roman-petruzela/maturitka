@@ -1,5 +1,5 @@
 ---
-title: "43 Elektromagnetické záření"
+title: "Elektromagnetické záření"
 source: "FYZIKA-maturitní otázky/43 Elektromagnetické záření.docx"
 ---
 Přehled elektromagnetického záření
