@@ -207,11 +207,12 @@ function categoryPills(): void {
 // A jump within the page (a formula of the rail, the table of contents, a category pill) lands its
 // target in the middle of the screen rather than under the header. The browser still does the jump
 // itself — it keeps :target and the hash in step — only the target's scroll-margin is set first, to
-// the gap that centres it. A target taller than the screen keeps its CSS margin.
+// the gap that centres it. A target taller than the screen keeps its CSS margin, and so does a heading:
+// the section it opens follows below it, so it belongs at the top, not mid-screen.
 function centredJumps(): void {
 	const centre = (id: string) => {
 		const target = document.getElementById(id);
-		if (!target) return;
+		if (!target || target.matches('h1, h2, h3, h4, h5, h6, .group-block-head')) return;
 		const gap = (window.innerHeight - target.getBoundingClientRect().height) / 2;
 		target.style.scrollMarginTop = gap > 0 ? `${gap}px` : '';
 	};
