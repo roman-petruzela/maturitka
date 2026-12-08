@@ -87,11 +87,11 @@ Klasický sdílený Ethernet (sběrnice, hub).
 
 ### CSMA/CA – předcházení kolizím
 
-Wi-Fi; rádio neumí při vysílání poslouchat, takže kolizi nepozná.
+Používá ji Wi-Fi. Rádio neumí zároveň vysílat a poslouchat, takže kolizi (dvě stanice vysílají naráz a signály se zničí) nepozná. Proto se kolizím snaží **předejít**:
 
-1. Stanice naslouchá a při volném kanálu ještě počká náhodnou dobu.
-2. Volitelně pošle **RTS** a čeká na **CTS** (ostatní mlčí).
-3. Příjemce potvrdí rámec **ACK**; bez ACK se rámec pošle znovu.
+1. Stanice poslouchá, jestli je kanál volný, a pak ještě počká náhodně dlouhou dobu, aby nezačala současně s jinou čekající stanicí.
+2. Volitelně si kanál „zamluví“: pošle **RTS** (Request to Send – „můžu vysílat?“) a čeká na **CTS** (Clear to Send – „můžeš“). CTS slyší všechny stanice v dosahu přístupového bodu a po tu dobu mlčí.
+3. Po přijetí rámce pošle příjemce **ACK** (acknowledgement – „došlo v pořádku“). Když ACK nepřijde, odesílatel bere rámec za ztracený a pošle ho znovu.
 
 ### Token a plný duplex
 
