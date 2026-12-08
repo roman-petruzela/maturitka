@@ -39,6 +39,11 @@ Plné znění výstupů je v [přehledu ŠVP](/it/reference/svp-prehled/#494-po�
 
 ## Témata kategorie
 
+**Odpovědi na maturitní okruhy**
+
+- [Okruh 1 – Počítačová síť](/it/pocitacove-site/okruh-1-pocitacova-sit/)
+- [Okruh 2 – Síťový model](/it/pocitacove-site/okruh-2-sitovy-model/)
+
 **Základy a modely**
 
 - [Počítačové sítě – definice, dělení, topologie a přístupové metody](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/)
@@ -83,8 +88,8 @@ Kompletní seznam je v [maturitních okruzích IT](/it/reference/maturitni-okruh
 
 | Okruh | Stránky |
 | --- | --- |
-| [1) Počítačová síť](/it/reference/maturitni-okruhy/#1-počítačová-síť) | [definice, dělení, výpočetní model](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/), [technická dokumentace](/it/pocitacove-site/19-technicka-dokumentace-site/) |
-| [2) Síťový model](/it/reference/maturitni-okruhy/#2-síťový-model) | [standardizace, ISO/OSI a TCP/IP](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/), [protokoly](/it/pocitacove-site/03-protokoly-tcp-ip/), [datagram a rozbor paketu](/it/pocitacove-site/11-ip-protokol-a-ipv4-datagram/) |
+| [1) Počítačová síť](/it/reference/maturitni-okruhy/#1-počítačová-síť) | **[celá odpověď](/it/pocitacove-site/okruh-1-pocitacova-sit/)**; podrobněji [definice, dělení, výpočetní model](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/), [technická dokumentace](/it/pocitacove-site/19-technicka-dokumentace-site/) |
+| [2) Síťový model](/it/reference/maturitni-okruhy/#2-síťový-model) | **[celá odpověď](/it/pocitacove-site/okruh-2-sitovy-model/)**; podrobněji [standardizace, ISO/OSI a TCP/IP](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/), [protokoly](/it/pocitacove-site/03-protokoly-tcp-ip/), [datagram a rozbor paketu](/it/pocitacove-site/11-ip-protokol-a-ipv4-datagram/) |
 | [3) IP adresace IPv4 a IPv6](/it/reference/maturitni-okruhy/#3-ip-adresace-ipv4-a-ipv6) | [IPv4](/it/pocitacove-site/12-ipv4-adresovani/), [CIDR a VLSM](/it/pocitacove-site/13-cidr-podsitovani-a-vlsm/), [IPv6](/it/pocitacove-site/15-ipv6-adresovani/), [DHCP](/it/pocitacove-site/03-protokoly-tcp-ip/#dhcp-dynamic-host-configuration-protocol) |
 | [4) Routování mezi sítěmi, provoz globální sítě](/it/reference/maturitni-okruhy/#4-routování-mezi-sítěmi-provoz-globální-sítě) | [směrování](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/), [NAT](/it/pocitacove-site/14-nat-preklad-adres/), [DNS](/it/pocitacove-site/17-dns-system-domenovych-jmen/), [Internet a IoT](/it/pocitacove-site/04-internet/) |
 | [5) Informace v počítačových sítích](/it/reference/maturitni-okruhy/#5-informace-v-počítačových-sítích) | [informace, signály a přenosový kanál](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/) |
@@ -98,19 +103,19 @@ Otázky tří písemek k maturitním okruhům (body v závorce). U každé otáz
 
 **Okruhy 1 a 2 – počítačová síť a síťový model**
 
-1. Definujte počítačovou síť. (1 b) – [definice](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#co-je-počítačová-síť)
-2. Rozdělte počítačové sítě. (5 b) – [dělení sítí](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#dělení-počítačových-sítí)
-3. Jaké druhy topologií počítačových sítí máme? (2 b) – [topologie](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#topologie-sítě)
-4. Zakreslete tři nejčastější fyzické topologie sítí. (3 b)
-5. Jaké výpočtové modely (přístupy k počítači) znáte? (3 b) – [výpočetní model](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#výpočetní-model--role-uzlů-v-síti)
-6. Zakreslete schematické značky technické dokumentace sítě (datová zásuvka, kabeláž, průchodka zdí, průchodka stropem / podlahou…). (5 b) – [technická dokumentace](/it/pocitacove-site/19-technicka-dokumentace-site/)
-7. Jaké náležitosti musí mít technická dokumentace? (12 b) – [technická dokumentace](/it/pocitacove-site/19-technicka-dokumentace-site/)
-8. Jaké standardy znáte? (4 b) – [standardizace](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/#standardizace-v-počítačových-sítích)
-9. Zakreslete všechny vrstvy ISO/OSI a porovnejte je s TCP/IP. (11 b) – [ISO/OSI a TCP/IP](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/)
-10. Co je linkový broadcast, na které vrstvě se s ním setkáme a které zařízení s ním pracuje? (3 b) – [Ethernet a LAN](/it/pocitacove-site/08-ethernet-a-lan/)
-11. Který protokol zjistí MAC adresu vzdáleného počítače? (1 b) – [protokoly TCP/IP](/it/pocitacove-site/03-protokoly-tcp-ip/)
+1. Definujte počítačovou síť. (1 b) – [definice](/it/pocitacove-site/okruh-1-pocitacova-sit/#definice-počítačové-sítě)
+2. Rozdělte počítačové sítě. (5 b) – [členění sítí](/it/pocitacove-site/okruh-1-pocitacova-sit/#členění-počítačových-sítí)
+3. Jaké druhy topologií počítačových sítí máme? (2 b) – [topologie](/it/pocitacove-site/okruh-1-pocitacova-sit/#podle-topologie)
+4. Zakreslete tři nejčastější fyzické topologie sítí. (3 b) – [topologie](/it/pocitacove-site/okruh-1-pocitacova-sit/#podle-topologie)
+5. Jaké výpočtové modely (přístupy k počítači) znáte? (3 b) – [výpočtový model](/it/pocitacove-site/okruh-1-pocitacova-sit/#výpočtový-model)
+6. Zakreslete schematické značky technické dokumentace sítě (datová zásuvka, kabeláž, průchodka zdí, průchodka stropem / podlahou…). (5 b) – [schematické značky](/it/pocitacove-site/okruh-1-pocitacova-sit/#schematické-značky-ve-výkresu)
+7. Jaké náležitosti musí mít technická dokumentace? (12 b) – [náležitosti dokumentace](/it/pocitacove-site/okruh-1-pocitacova-sit/#náležitosti-dokumentace)
+8. Jaké standardy znáte? (4 b) – [standardizace](/it/pocitacove-site/okruh-2-sitovy-model/#standardizace-ve-světě-počítačových-sítí)
+9. Zakreslete všechny vrstvy ISO/OSI a porovnejte je s TCP/IP. (11 b) – [ISO/OSI a TCP/IP](/it/pocitacove-site/okruh-2-sitovy-model/#rm-isoosi-a-tcpip)
+10. Co je linkový broadcast, na které vrstvě se s ním setkáme a které zařízení s ním pracuje? (3 b) – [linkový broadcast](/it/pocitacove-site/okruh-2-sitovy-model/#zapouzdření)
+11. Který protokol zjistí MAC adresu vzdáleného počítače? (1 b) – [ARP](/it/pocitacove-site/okruh-2-sitovy-model/#síťová-vrstva)
 12. Na které vrstvě se směruje a které zařízení to provádí? (2 b) – [směrování](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/)
-13. Co znamenají zkratky DHCP, DNS a FTP a kde se tyto protokoly používají? (6 b) – [protokoly TCP/IP](/it/pocitacove-site/03-protokoly-tcp-ip/)
+13. Co znamenají zkratky DHCP, DNS a FTP a kde se tyto protokoly používají? (6 b) – [aplikační protokoly](/it/pocitacove-site/okruh-2-sitovy-model/#aplikační-vrstva)
 
 **Okruhy 3 a 4 – IP adresace a routování**
 

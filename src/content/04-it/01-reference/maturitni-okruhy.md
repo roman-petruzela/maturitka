@@ -12,12 +12,16 @@ U každého bodu je odkaz na materiál, který ho na webu nejlépe pokrývá.
 
 ## 1) Počítačová síť
 
+**Celá odpověď:** [Okruh 1 – Počítačová síť](/it/pocitacove-site/okruh-1-pocitacova-sit/)
+
 - [definice počítačové sítě](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#co-je-počítačová-síť)
 - [výpočtový model](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#výpočetní-model--role-uzlů-v-síti)
 - [členění počítačových sítí](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#dělení-počítačových-sítí), [topologie a přístupové metody](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/#topologie-sítě)
 - [tvorba technické dokumentace sítě](/it/pocitacove-site/19-technicka-dokumentace-site/)
 
 ## 2) Síťový model
+
+**Celá odpověď:** [Okruh 2 – Síťový model](/it/pocitacove-site/okruh-2-sitovy-model/)
 
 - [standardizace ve světě počítačových sítí](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/#standardizace-v-počítačových-sítích)
 - [RM ISO/OSI a TCP/IP](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/)
