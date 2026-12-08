@@ -43,6 +43,10 @@ Plné znění výstupů je v [přehledu ŠVP](/it/reference/svp-prehled/#494-po�
 
 - [Okruh 1 – Počítačová síť](/it/pocitacove-site/okruh-1-pocitacova-sit/)
 - [Okruh 2 – Síťový model](/it/pocitacove-site/okruh-2-sitovy-model/)
+- [Okruh 3 – IP adresace IPv4 a IPv6](/it/pocitacove-site/okruh-3-ip-adresace/)
+- [Okruh 4 – Routování mezi sítěmi, provoz globální sítě](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/)
+- [Okruh 5 – Informace v počítačových sítích](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/)
+- [Okruh 6 – Hardware počítačových sítí a Ethernet](/it/pocitacove-site/okruh-6-hardware-a-ethernet/)
 
 **Základy a modely**
 
@@ -90,10 +94,10 @@ Kompletní seznam je v [maturitních okruzích IT](/it/reference/maturitni-okruh
 | --- | --- |
 | [1) Počítačová síť](/it/reference/maturitni-okruhy/#1-počítačová-síť) | **[celá odpověď](/it/pocitacove-site/okruh-1-pocitacova-sit/)**; podrobněji [definice, dělení, výpočetní model](/it/pocitacove-site/01-pocitacove-site-definice-pojmy-deleni-topologie-pristupove-metody/), [technická dokumentace](/it/pocitacove-site/19-technicka-dokumentace-site/) |
 | [2) Síťový model](/it/reference/maturitni-okruhy/#2-síťový-model) | **[celá odpověď](/it/pocitacove-site/okruh-2-sitovy-model/)**; podrobněji [standardizace, ISO/OSI a TCP/IP](/it/pocitacove-site/02-standardizace-model-iso-osi-a-tcp-ip/), [protokoly](/it/pocitacove-site/03-protokoly-tcp-ip/), [datagram a rozbor paketu](/it/pocitacove-site/11-ip-protokol-a-ipv4-datagram/) |
-| [3) IP adresace IPv4 a IPv6](/it/reference/maturitni-okruhy/#3-ip-adresace-ipv4-a-ipv6) | [IPv4](/it/pocitacove-site/12-ipv4-adresovani/), [CIDR a VLSM](/it/pocitacove-site/13-cidr-podsitovani-a-vlsm/), [IPv6](/it/pocitacove-site/15-ipv6-adresovani/), [DHCP](/it/pocitacove-site/03-protokoly-tcp-ip/#dhcp-dynamic-host-configuration-protocol) |
-| [4) Routování mezi sítěmi, provoz globální sítě](/it/reference/maturitni-okruhy/#4-routování-mezi-sítěmi-provoz-globální-sítě) | [směrování](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/), [NAT](/it/pocitacove-site/14-nat-preklad-adres/), [DNS](/it/pocitacove-site/17-dns-system-domenovych-jmen/), [Internet a IoT](/it/pocitacove-site/04-internet/) |
-| [5) Informace v počítačových sítích](/it/reference/maturitni-okruhy/#5-informace-v-počítačových-sítích) | [informace, signály a přenosový kanál](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/) |
-| [6) Hardware počítačových sítí a Ethernet](/it/reference/maturitni-okruhy/#6-hardware-počítačových-sítí-a-ethernet) | [pasivní prvky](/it/pocitacove-site/06-pasivni-sitove-prvky-a-kabelaz/), [aktivní prvky a MAC](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/), [Ethernet](/it/pocitacove-site/08-ethernet-a-lan/) |
+| [3) IP adresace IPv4 a IPv6](/it/reference/maturitni-okruhy/#3-ip-adresace-ipv4-a-ipv6) | **[celá odpověď](/it/pocitacove-site/okruh-3-ip-adresace/)**; podrobněji [IPv4](/it/pocitacove-site/12-ipv4-adresovani/), [CIDR a VLSM](/it/pocitacove-site/13-cidr-podsitovani-a-vlsm/), [IPv6](/it/pocitacove-site/15-ipv6-adresovani/), [DHCP](/it/pocitacove-site/03-protokoly-tcp-ip/#dhcp-dynamic-host-configuration-protocol) |
+| [4) Routování mezi sítěmi, provoz globální sítě](/it/reference/maturitni-okruhy/#4-routování-mezi-sítěmi-provoz-globální-sítě) | **[celá odpověď](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/)**; podrobněji [směrování](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/), [NAT](/it/pocitacove-site/14-nat-preklad-adres/), [DNS](/it/pocitacove-site/17-dns-system-domenovych-jmen/), [Internet a IoT](/it/pocitacove-site/04-internet/) |
+| [5) Informace v počítačových sítích](/it/reference/maturitni-okruhy/#5-informace-v-počítačových-sítích) | **[celá odpověď](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/)**; podrobněji [informace, signály a přenosový kanál](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/) |
+| [6) Hardware počítačových sítí a Ethernet](/it/reference/maturitni-okruhy/#6-hardware-počítačových-sítí-a-ethernet) | **[celá odpověď](/it/pocitacove-site/okruh-6-hardware-a-ethernet/)**; podrobněji [pasivní prvky](/it/pocitacove-site/06-pasivni-sitove-prvky-a-kabelaz/), [aktivní prvky a MAC](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/), [Ethernet](/it/pocitacove-site/08-ethernet-a-lan/) |
 
 Síťová témata se objevují i v okruzích kybernetické bezpečnosti (útoky na síť, DNS, protokoly vzdáleného přístupu) – viz [bezpečnost, správa a diagnostika](/it/pocitacove-site/20-bezpecnost-sprava-a-diagnostika-site/).
 
@@ -114,39 +118,39 @@ Otázky tří písemek k maturitním okruhům (body v závorce). U každé otáz
 9. Zakreslete všechny vrstvy ISO/OSI a porovnejte je s TCP/IP. (11 b) – [ISO/OSI a TCP/IP](/it/pocitacove-site/okruh-2-sitovy-model/#rm-isoosi-a-tcpip)
 10. Co je linkový broadcast, na které vrstvě se s ním setkáme a které zařízení s ním pracuje? (3 b) – [linkový broadcast](/it/pocitacove-site/okruh-2-sitovy-model/#zapouzdření)
 11. Který protokol zjistí MAC adresu vzdáleného počítače? (1 b) – [ARP](/it/pocitacove-site/okruh-2-sitovy-model/#síťová-vrstva)
-12. Na které vrstvě se směruje a které zařízení to provádí? (2 b) – [směrování](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/)
+12. Na které vrstvě se směruje a které zařízení to provádí? (2 b) – [směrování](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#propojení-více-sítí)
 13. Co znamenají zkratky DHCP, DNS a FTP a kde se tyto protokoly používají? (6 b) – [aplikační protokoly](/it/pocitacove-site/okruh-2-sitovy-model/#aplikační-vrstva)
 
 **Okruhy 3 a 4 – IP adresace a routování**
 
-1. Jaké jsou třídy IP adres a jejich vlastnosti? (10 b) – [třídy adres](/it/pocitacove-site/12-ipv4-adresovani/#třídy-ip-adres)
-2. K čemu slouží DHCP server, co musí být nastaveno a co znamená zkratka? (5 b) – [DHCP](/it/pocitacove-site/03-protokoly-tcp-ip/#dhcp-dynamic-host-configuration-protocol)
-3. Uveďte rozsahy privátních IP adres ve všech třídách. (3 b) – [privátní adresy](/it/pocitacove-site/12-ipv4-adresovani/#veřejné-a-privátní-adresy)
-4. Co znamená unicast, broadcast a anycast a ve které verzi IP existují? (6 b) – [druhy vysílání](/it/pocitacove-site/12-ipv4-adresovani/#druhy-vysílání), [IPv6](/it/pocitacove-site/15-ipv6-adresovani/)
-5. Co je CIDR? Uveďte příklad IP adresy. (2 b) – [CIDR](/it/pocitacove-site/13-cidr-podsitovani-a-vlsm/)
-6. Uveďte příklad IPv6 adresy. (2 b) – [IPv6](/it/pocitacove-site/15-ipv6-adresovani/)
+1. Jaké jsou třídy IP adres a jejich vlastnosti? (10 b) – [třídy adres](/it/pocitacove-site/okruh-3-ip-adresace/#třídy-adres)
+2. K čemu slouží DHCP server, co musí být nastaveno a co znamená zkratka? (5 b) – [DHCP](/it/pocitacove-site/okruh-3-ip-adresace/#statické-ip-adresování-a-dhcp)
+3. Uveďte rozsahy privátních IP adres ve všech třídách. (3 b) – [privátní adresy](/it/pocitacove-site/okruh-3-ip-adresace/#vyhrazené-a-privátní-adresy)
+4. Co znamená unicast, broadcast a anycast a ve které verzi IP existují? (6 b) – [druhy vysílání](/it/pocitacove-site/okruh-3-ip-adresace/#druhy-vysílání)
+5. Co je CIDR? Uveďte příklad IP adresy. (2 b) – [CIDR](/it/pocitacove-site/okruh-3-ip-adresace/#cidr)
+6. Uveďte příklad IPv6 adresy. (2 b) – [IPv6](/it/pocitacove-site/okruh-3-ip-adresace/#ipv6)
 7. Spočítejte masku, NetID a broadcast pro adresu 1.2.3.4, má-li síť pojmout 129 počítačů. (3 b) – ||129 zařízení potřebuje 8 bitů pro zařízení ($2^8 - 2 = 254$, sedm bitů by dalo jen 126), maska /24 = 255.255.255.0, NetID 1.2.3.0, broadcast 1.2.3.255||
-8. Jaký aktivní prvek propojuje sítě? Napište jeho vlastnosti. (3 b) – [aktivní prvky](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/#přehled-aktivních-prvků)
-9. Jaké údaje obsahuje routovací tabulka? (7 b) – [routovací tabulka](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/)
-10. Co znamenají zkratky NAT a PAT, jaké jsou varianty? Uveďte příklad. (4 b) – [NAT](/it/pocitacove-site/14-nat-preklad-adres/)
-11. Co znamená DNS, jak služba pracuje a jaké jsou typy záznamů? Uveďte příklad. (3 b) – [DNS](/it/pocitacove-site/17-dns-system-domenovych-jmen/)
-12. Jak chápete pojem Internet věcí? (bez bodů) – [Internet věcí](/it/pocitacove-site/04-internet/#internet-věcí-iot)
+8. Jaký aktivní prvek propojuje sítě? Napište jeho vlastnosti. (3 b) – [propojení sítí](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#propojení-více-sítí)
+9. Jaké údaje obsahuje routovací tabulka? (7 b) – [routovací tabulka](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#routovací-tabulka)
+10. Co znamenají zkratky NAT a PAT, jaké jsou varianty? Uveďte příklad. (4 b) – [NAT](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#druhy-překladu-adres-nat)
+11. Co znamená DNS, jak služba pracuje a jaké jsou typy záznamů? Uveďte příklad. (3 b) – [DNS](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#systém-domén-dns)
+12. Jak chápete pojem Internet věcí? (bez bodů) – [Internet věcí](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/#internet-věcí)
 
 **Okruhy 2, 5 a bezpečnost – protokoly a přenos informace**
 
-1. Vyjmenujte nejdůležitější položky hlavičky IPv4 a jejich význam. (5 b) – [hlavička IPv4](/it/pocitacove-site/11-ip-protokol-a-ipv4-datagram/#hlavička-ipv4-datagramu)
-2. Co znamená TCP a které služby ho používají? (5 b) – [protokoly TCP/IP](/it/pocitacove-site/03-protokoly-tcp-ip/)
+1. Vyjmenujte nejdůležitější položky hlavičky IPv4 a jejich význam. (5 b) – [hlavička IPv4](/it/pocitacove-site/okruh-2-sitovy-model/#druhy-datagramu)
+2. Co znamená TCP a které služby ho používají? (5 b) – [TCP a UDP](/it/pocitacove-site/okruh-2-sitovy-model/#transportní-vrstva-tcp-a-udp)
 3. Počítač pošle `ping czc.cz` a s cílem ještě nekomunikoval – co se stane, aby odpověď došla zpět? (4 b) – [DNS](/it/pocitacove-site/17-dns-system-domenovych-jmen/), [ARP](/it/pocitacove-site/08-ethernet-a-lan/), [ICMP](/it/pocitacove-site/11-ip-protokol-a-ipv4-datagram/#icmp)
 4. Jaké programy a příkazy použijete k analýze provozu v síti? (4 b) – [diagnostika](/it/pocitacove-site/20-bezpecnost-sprava-a-diagnostika-site/#diagnostika-sítě)
 5. Jaké šifrovací protokoly znáte a které služby je používají? (4 b) – [bezpečnost sítě](/it/pocitacove-site/20-bezpecnost-sprava-a-diagnostika-site/)
 6. Co je asymetrická šifra? (2 b) – [šifrování](/it/kyberneticka-bezpecnost/03-kryptografie-a-sifrovani/#symetrické-a-asymetrické-šifrování)
 7. Co všechno je potřeba na počítačové síti zabezpečit? (8 b) – [bezpečnost sítě](/it/pocitacove-site/20-bezpecnost-sprava-a-diagnostika-site/)
-8. Jaký je rozdíl mezi daty a informacemi? (2 b) – [informace a data](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#informace-a-data)
-9. Nakreslete a popište analogový a digitální signál. (4 b) – [signál](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#signál)
-10. Popište nebo zakreslete paralelní a sériový přenos dat. (4 b) – [způsoby přenosu](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#sériový-a-paralelní-přenos)
-11. Jaké druhy multiplexingu znáte? (3 b) – [multiplex](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#multiplex)
-12. Zakreslete frekvenční multiplex. (2 b) – [multiplex](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#multiplex)
-13. Zakreslete všechny typy modulace. (4 b) – [modulace](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#modulace)
+8. Jaký je rozdíl mezi daty a informacemi? (2 b) – [informace a data](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#informace-a-data-jednotky-a-prefixy)
+9. Nakreslete a popište analogový a digitální signál. (4 b) – [signál](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#analogový-a-digitální-signál)
+10. Popište nebo zakreslete paralelní a sériový přenos dat. (4 b) – [způsoby přenosu](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#sériový-a-paralelní-přenos)
+11. Jaké druhy multiplexingu znáte? (3 b) – [multiplex](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#multiplexing)
+12. Zakreslete frekvenční multiplex. (2 b) – [multiplex](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#multiplexing)
+13. Zakreslete všechny typy modulace. (4 b) – [modulace](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/#modulace)
 
 ## Co je jen okrajové
 

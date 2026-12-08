@@ -30,12 +30,16 @@ U každého bodu je odkaz na materiál, který ho na webu nejlépe pokrývá.
 
 ## 3) IP adresace IPv4 a IPv6
 
+**Celá odpověď:** [Okruh 3 – IP adresace IPv4 a IPv6](/it/pocitacove-site/okruh-3-ip-adresace/)
+
 - [základní pojmy: třídy adres, síťová maska, NetID, HostID, Broadcast](/it/pocitacove-site/12-ipv4-adresovani/)
 - [statické IP adresování a DHCP](/it/pocitacove-site/12-ipv4-adresovani/#statické-a-dynamické-přidělování-adres) — DHCP viz i [protokoly TCP/IP](/it/pocitacove-site/03-protokoly-tcp-ip/#dhcp-dynamic-host-configuration-protocol) a [operační systémy](/it/operacni-systemy/23-dhcp/)
 - [nedostatek IP adres a jeho řešení (CIDR)](/it/pocitacove-site/13-cidr-podsitovani-a-vlsm/)
 - vyhrazené adresy, privátní adresy — [IPv4](/it/pocitacove-site/12-ipv4-adresovani/#vyhrazené-adresy), [IPv6](/it/pocitacove-site/15-ipv6-adresovani/#důležité-adresy-a-prefixy)
 
 ## 4) Routování mezi sítěmi, provoz globální sítě
+
+**Celá odpověď:** [Okruh 4 – Routování mezi sítěmi, provoz globální sítě](/it/pocitacove-site/okruh-4-routovani-a-globalni-sit/)
 
 - [propojení více sítí, routovací tabulka](/it/pocitacove-site/16-smerovani-a-routovaci-tabulka/) — prakticky v [Cisco Packet Tracer](/it/pocitacove-site/22-cisco-packet-tracer/)
 - [druhy překladu adres (NAT)](/it/pocitacove-site/14-nat-preklad-adres/)
@@ -44,12 +48,16 @@ U každého bodu je odkaz na materiál, který ho na webu nejlépe pokrývá.
 
 ## 5) Informace v počítačových sítích
 
+**Celá odpověď:** [Okruh 5 – Informace v počítačových sítích](/it/pocitacove-site/okruh-5-informace-v-pocitacovych-sitich/)
+
 - [informace a data, jednotky a prefixy, diskrétní a spojitá informace](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#informace-a-data)
 - [analogový a digitální signál, paralelní a sériový přenos](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#signál)
 - [přepínání paketů a okruhů](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#přepojování-okruhů-zpráv-a-paketů), [multiplexing](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#multiplex)
 - [vlastnosti přenosového kanálu](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#vlastnosti-přenosového-kanálu), [modulace](/it/pocitacove-site/05-informace-signaly-a-prenosovy-kanal/#modulace)
 
 ## 6) Hardware počítačových sítí a Ethernet
+
+**Celá odpověď:** [Okruh 6 – Hardware počítačových sítí a Ethernet](/it/pocitacove-site/okruh-6-hardware-a-ethernet/)
 
 - [přenosová média, pasivní prvky sítě](/it/pocitacove-site/06-pasivni-sitove-prvky-a-kabelaz/)
 - [aktivní prvky, jejich charakteristika](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/), [MAC adresa](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/#mac-adresa), [síťové karty](/it/pocitacove-site/07-aktivni-sitove-prvky-a-sitova-karta/#síťová-karta-nic)
