@@ -5,12 +5,39 @@ import { buildFormulaRail, markFitting, SLACK } from './rail-formulas';
 // Below the three-column breakpoint each rail collapses behind its own button. A button + class
 // rather than <details>: the rails must be plainly visible (and not collapsible) on desktop, and a
 // <details> can't be forced open from CSS across browsers.
+// On a phone both rails are sheets over the page, opened from the bottom dock (a toggle names its
+// rail by selector, `data-rail-toggle=".rail-nav"`, when it sits outside it): a sheet closes on a jump
+// within the page, on Escape and on a tap beside it, and the page under it does not scroll.
 function railToggles(): void {
-	document.querySelectorAll<HTMLElement>('[data-rail-toggle]').forEach((btn) => {
-		const rail = btn.closest('.rail');
-		if (!rail) return;
-		btn.addEventListener('click', () => {
-			btn.setAttribute('aria-expanded', String(rail.classList.toggle('is-open')));
+	const phone = window.matchMedia('(max-width: 1023.98px)');
+	const all = Array.from(document.querySelectorAll<HTMLElement>('[data-rail-toggle]'));
+	const owner = (t: HTMLElement) =>
+		t.dataset.railToggle ? document.querySelector(t.dataset.railToggle) : t.closest('.rail');
+	document.querySelectorAll<HTMLElement>('.rail').forEach((rail) => {
+		const toggles = all.filter((t) => owner(t) === rail);
+		const body = rail.querySelector<HTMLElement>('.rail-body');
+		if (!toggles.length || !body) return;
+		const set = (open: boolean) => {
+			rail.classList.toggle('is-open', open);
+			for (const t of toggles) t.setAttribute('aria-expanded', String(open));
+			document.body.classList.toggle('sheet-open', document.querySelector('.rail.is-open') !== null);
+			// the subject index opens at the topic being read, not at the subject's first topic
+			const current = open ? body.querySelector('.is-current') : null;
+			if (current)
+				body.scrollTop +=
+					current.getBoundingClientRect().top - body.getBoundingClientRect().top - body.clientHeight / 3;
+		};
+		for (const t of toggles) t.addEventListener('click', () => set(!rail.classList.contains('is-open')));
+		body.addEventListener('click', (e) => {
+			if (phone.matches && e.target instanceof Element && e.target.closest('a[href^="#"]')) set(false);
+		});
+		document.addEventListener('keydown', (e) => {
+			if (phone.matches && e.key === 'Escape' && rail.classList.contains('is-open')) set(false);
+		});
+		document.addEventListener('click', (e) => {
+			const t = e.target;
+			if (!phone.matches || !rail.classList.contains('is-open') || !(t instanceof Node)) return;
+			if (!body.contains(t) && !toggles.some((tg) => tg.contains(t))) set(false);
 		});
 	});
 }
@@ -56,6 +83,7 @@ function tocSpy(): void {
 	if (!pairs.length) return;
 
 	let active: HTMLAnchorElement | null = null;
+	const dockLabel = document.querySelector('[data-dock-current]');
 	const sync = () => {
 		const cutoff = window.innerHeight / 2 + 2;
 		let current = pairs[0];
@@ -70,6 +98,7 @@ function tocSpy(): void {
 		active?.classList.remove('is-active');
 		current.link.classList.add('is-active');
 		active = current.link;
+		if (dockLabel) dockLabel.textContent = current.link.textContent;
 	};
 	let ticking = false;
 	window.addEventListener(

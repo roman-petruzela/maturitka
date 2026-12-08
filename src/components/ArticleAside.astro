@@ -96,4 +96,30 @@ const base = shown.length ? Math.min(...shown.map((h) => h.depth)) : 1;
 			)
 		}
 	</div>
+
+	{/* Phone only: a bar at the bottom, in reach of the thumb, so the neighbours and the table of
+	    contents are one tap away wherever you are in the article. Its middle button folds the same
+	    .rail-body open, shown there as a sheet over the page. */}
+	<nav class="dock" aria-label="Ovládání stránky">
+		{prev ? (
+			<a class="dock-step" href={prev.href} aria-label={`Předchozí: ${prev.title}`}>‹</a>
+		) : (
+			<span class="dock-step" aria-hidden="true" />
+		)}
+		<button class="dock-toc" type="button" data-rail-toggle aria-expanded="false">
+			<span class="dock-toc-label">Obsah</span>
+			<span class="dock-toc-current" data-dock-current>{shown[0]?.text ?? ''}</span>
+		</button>
+		{/* opens the subject index (SubjectRail, .rail-nav) as the same kind of sheet */}
+		<button class="dock-step dock-nav" type="button" data-rail-toggle=".rail-nav" aria-expanded="false" aria-label="Témata předmětu">
+			<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+				<path d="M4 7h16M4 12h16M4 17h16" />
+			</svg>
+		</button>
+		{next ? (
+			<a class="dock-step" href={next.href} aria-label={`Další: ${next.title}`}>›</a>
+		) : (
+			<span class="dock-step" aria-hidden="true" />
+		)}
+	</nav>
 </aside>

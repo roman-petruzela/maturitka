@@ -596,7 +596,133 @@
 		margin: 2.5rem auto 0;
 	}
 
-	.reading-shell > .rail-nav {
-		margin-top: 1.5rem;
+	/* the dock's buttons take over from the folded rows above and below the text */
+	.rail-aside > .rail-toggle,
+	.rail-nav > .rail-toggle {
+		display: none;
+	}
+
+	/* the table of contents (with the formula rail) and the subject index open as a sheet over the
+	   page, right above the dock; the huge spread shadow dims the page and is what a tap "beside it"
+	   lands on */
+	.rail-aside.is-open > .rail-body,
+	.rail-nav.is-open > .rail-body {
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: calc(var(--dock-h) + env(safe-area-inset-bottom));
+		z-index: 40;
+		max-height: min(70vh, 34rem);
+		padding: 1rem 1.25rem 1.25rem;
+		background: var(--surface-raised);
+		border-top: 1px solid var(--border-strong);
+		box-shadow: 0 0 0 100vmax rgba(10, 8, 6, 0.6);
+		animation: sheet-up var(--dur-move) var(--ease);
+	}
+
+	.rail-aside .rail-title,
+	.rail-nav .rail-title {
+		display: block;
+	}
+
+	/* a finger, not a cursor: rows of ~44px */
+	.rail-aside .rail-toc a {
+		padding-block: 0.6rem;
+	}
+
+	body.sheet-open {
+		overflow: hidden;
+	}
+
+	/* room for the dock under the last line of the page */
+	body:has(.dock) {
+		padding-bottom: calc(var(--dock-h) + env(safe-area-inset-bottom));
+	}
+
+	.dock {
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 41;
+		display: flex;
+		align-items: stretch;
+		height: calc(var(--dock-h) + env(safe-area-inset-bottom));
+		padding-bottom: env(safe-area-inset-bottom);
+		background: var(--surface-raised);
+		border-top: 1px solid var(--border-strong);
+		font-family: var(--sans);
+	}
+
+	.dock-step {
+		flex: 0 0 var(--dock-h);
+		display: grid;
+		place-items: center;
+		color: var(--fg);
+		font-size: 1.6rem;
+		line-height: 1;
+		text-decoration: none;
+	}
+
+	.dock-toc {
+		flex: 1 1 auto;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		padding: 0 0.75rem;
+		background: none;
+		border: none;
+		border-inline: 1px solid var(--border);
+		color: var(--fg);
+		font: inherit;
+		text-align: center;
+		cursor: pointer;
+	}
+
+	.dock-toc-label {
+		font-size: var(--t-xs);
+		color: var(--muted);
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+	}
+
+	.dock-toc-current {
+		overflow: hidden;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+		font-size: var(--t-sm);
+		font-weight: 600;
+	}
+
+	button.dock-step {
+		background: none;
+		border: none;
+		border-right: 1px solid var(--border);
+		cursor: pointer;
+	}
+
+	a.dock-step:active,
+	.dock-step[aria-expanded="true"],
+	.dock-toc:active,
+	.dock-toc[aria-expanded="true"] .dock-toc-label {
+		color: var(--accent);
+	}
+}
+
+:root {
+	--dock-h: 3.25rem;
+}
+
+@media (min-width: 1024px) {
+	.dock {
+		display: none;
+	}
+}
+
+@keyframes sheet-up {
+	from {
+		transform: translateY(1.5rem);
+		opacity: 0;
 	}
 }
