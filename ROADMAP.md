@@ -6,16 +6,19 @@ Update it at the end of every session ([`docs/workflow.md`](docs/workflow.md)). 
 
 ## Now
 
-- IT sítě: one self-contained answer page per okruh. Pilot okruhy 1–2 done, waiting for the owner's review; then okruhy 3–6 and aligning pages 01 and 19 with them.
+- IT sítě: one self-contained answer page per okruh. Okruhy 1–6 written (order −0.9 … −0.4); waiting for the owner's review, then aligning pages 01 and 19 with them.
 
 ## Last sessions
 
 Newest first. Keep about 10 entries and delete older ones, because git keeps the history.
 
-### 2026-12-08 – IT sítě: answer pages for okruhy 1 and 2 (pilot)
+### 2026-12-08 – IT sítě: answer pages for okruhy 1–6
 - New `04-it/02-pocitacove-site/okruh-1-pocitacova-sit.md` and `okruh-2-sitovy-model.md` (order −0.9, −0.8: no
   number, right under the rozcestník). One section per official bullet, plain-language explanations, teacher's
   slides as pictures (`/images/content/it/pocitacove-site/okruh-1|okruh-2/`), worked Wireshark packet breakdown.
+- Same for okruhy 3–6 (`okruh-3-ip-adresace`, `okruh-4-routovani-a-globalni-sit`, `okruh-5-informace-v-pocitacovych-sitich`,
+  `okruh-6-hardware-a-ethernet`), 1 400–2 000 words each; pictures from the teacher's slides in `okruh-3/4/6`, a drawn
+  serial/parallel figure in `signaly/`.
 - Rozcestník, okruhy page and the písemka questions link to the answer pages.
 - Page 06: RJ45 pin order T568A/B table. Page 01: CSMA/CA with RTS/CTS/ACK explained.
 - Open: pages 01 (výpočetní model: 4 models vs. the teacher's 8) and 19 (no značení/symbols) undersell the answer page.
