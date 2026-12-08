@@ -55,7 +55,8 @@ Categories are ordered by the oral exam: Reference first, then the categories co
 maturitní okruhy (plain labels, no okruh numbers or other suffix), then the
 practical-exam categories, then the rest. Practical-exam topics
 (3D modelování, publishing, web, databases…) stay — they are only placed after the oral-exam
-ones so they do not crowd the subject page. `01-reference/maturitni-okruhy.md` links every okruh
+ones so they do not crowd the subject page. `02-pocitacove-site/okruh-N-….md` are self-contained answer pages per okruh (see the IT part of
+`docs/writing-style.md`); `01-reference/maturitni-okruhy.md` links every okruh
 item to the page that covers it (the cyber-security category has one page per okruh 16–19 and
 `05-zabezpeceni-siti-a-aplikaci` for okruh 20); "zatím bez podkladů" marks items with no page yet. Do not write
 pages on malware analysis, Diffie-Hellman key exchange, password attacks or DNS tunneling —

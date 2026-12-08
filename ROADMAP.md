@@ -6,11 +6,19 @@ Update it at the end of every session ([`docs/workflow.md`](docs/workflow.md)). 
 
 ## Now
 
-- Nothing in progress.
+- IT sítě: one self-contained answer page per okruh. Pilot okruhy 1–2 done, waiting for the owner's review; then okruhy 3–6 and aligning pages 01 and 19 with them.
 
 ## Last sessions
 
 Newest first. Keep about 10 entries and delete older ones, because git keeps the history.
+
+### 2026-12-08 – IT sítě: answer pages for okruhy 1 and 2 (pilot)
+- New `04-it/02-pocitacove-site/okruh-1-pocitacova-sit.md` and `okruh-2-sitovy-model.md` (order −0.9, −0.8: no
+  number, right under the rozcestník). One section per official bullet, plain-language explanations, teacher's
+  slides as pictures (`/images/content/it/pocitacove-site/okruh-1|okruh-2/`), worked Wireshark packet breakdown.
+- Rozcestník, okruhy page and the písemka questions link to the answer pages.
+- Page 06: RJ45 pin order T568A/B table. Page 01: CSMA/CA with RTS/CTS/ACK explained.
+- Open: pages 01 (výpočetní model: 4 models vs. the teacher's 8) and 19 (no značení/symbols) undersell the answer page.
 
 ### 2026-11-25 – Právo: Ústavní právo (učební materiál), release 0.7.18
 - New `09-pravo/01-ucebni-material/ustavni-pravo.md` (order 2), written from 15 photographed notes (handwriting plus a

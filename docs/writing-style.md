@@ -164,7 +164,9 @@ exercise lists. The introduction gives the definition in one sentence and links 
 Sections cover terms (lists, with the term in bold, `–` and the explanation), comparisons in tables, a
 step-by-step **Postup** where there is a procedure, and commands and addresses in backticks. Diagrams are WebP
 under `/images/content/it/…`. The page ends with `## Otázky k opakování`, 6–10 questions. Keep the anchors that
-`01-reference/maturitni-okruhy.md` links to. Topics the owner excluded are listed in
+`01-reference/maturitni-okruhy.md` links to. **Exception – okruh answer pages** (`okruh-N-….md`, `order` −0.9, −0.8, … right after the
+rozcestník): one self-contained answer per oral-exam okruh, one `##` per official bullet in the official order,
+every abbreviation explained at first use, about 1 500–2 000 words; the numbered topic pages stay as deep dives. Topics the owner excluded are listed in
 [`docs/content.md`](content.md).
 
 ### Other converted subjects (`05`–`13`)
