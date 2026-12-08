@@ -45,6 +45,21 @@ Nejčastěji **4 páry** měděných vodičů, každý pár **zkroucený**; kone
 
 Páry **oranžový, zelený, modrý, hnědý**, druhý vodič vždy bílý s proužkem. Pořadí určuje **EIA/TIA-568**: **T568A** a **T568B** (liší se prohozením oranžového a zeleného páru), u nás častěji T568B.
 
+**Pořadí vodičů v konektoru RJ45** (konektor kontakty k sobě, západkou od sebe, kabel míří dolů; pin 1 je vlevo):
+
+| Pin | T568A | T568B |
+| --- | --- | --- |
+| 1 | bílo-zelený | **bílo-oranžový** |
+| 2 | zelený | **oranžový** |
+| 3 | bílo-oranžový | **bílo-zelený** |
+| 4 | modrý | modrý |
+| 5 | bílo-modrý | bílo-modrý |
+| 6 | oranžový | **zelený** |
+| 7 | bílo-hnědý | bílo-hnědý |
+| 8 | hnědý | hnědý |
+
+Pomůcka pro T568B: **bílo-oranžová, oranžová, bílo-zelená, modrá, bílo-modrá, zelená, bílo-hnědá, hnědá**. Modrý pár je vždy uprostřed (4–5), hnědý vždy na konci (7–8). T568A vznikne prohozením oranžového a zeleného páru. Fast Ethernet (100 Mb/s) používá jen piny 1, 2, 3 a 6, gigabit všechny čtyři páry.
+
 - **Přímý kabel** – stejné zapojení na obou koncích; různá zařízení (PC – switch).
 - **Křížený** – A na jednom, B na druhém konci; stejná zařízení (PC – PC, switch – switch).
 - **Auto-MDI-X** – dnešní zařízení překříží sama, křížený kabel netřeba.
