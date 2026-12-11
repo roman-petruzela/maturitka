@@ -1,5 +1,6 @@
 // Behaviour of a topic page (article.topic): folding rails, formulas that fit, the formula rail,
 // the table of contents that follows the reading and the subject rail scrolled to the open topic.
+import { initQuiz } from './quiz';
 import { buildFormulaRail, markFitting, SLACK } from './rail-formulas';
 
 // Below the three-column breakpoint each rail collapses behind its own button. A button + class
@@ -133,6 +134,7 @@ export function initArticlePage(): void {
 	railToggles();
 	fittingFormulas(article);
 	buildFormulaRail(article);
+	initQuiz();
 	tocSpy();
 	centreCurrentTopic();
 }

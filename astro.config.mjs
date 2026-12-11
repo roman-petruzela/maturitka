@@ -15,6 +15,7 @@ import { remarkGraph } from './src/lib/markdown/remark-graph.ts';
 import { remarkGeometry } from './src/lib/markdown/remark-geometry.ts';
 import { remarkSolid } from './src/lib/markdown/remark-solid.ts';
 import { remarkTimeline } from './src/lib/markdown/remark-timeline.ts';
+import { remarkQuiz } from './src/lib/markdown/remark-quiz.ts';
 import { remarkFormulas } from './src/lib/markdown/remark-formulas.ts';
 
 // https://astro.build/config
@@ -30,6 +31,7 @@ export default defineConfig({
 				remarkGeometry,
 				remarkSolid,
 				remarkTimeline,
+				remarkQuiz,
 				remarkFormulas,
 			],
 			rehypePlugins: [

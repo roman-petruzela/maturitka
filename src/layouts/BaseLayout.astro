@@ -139,6 +139,7 @@ const ogImage = new URL('/og.png?v=2', Astro.site);
 			if (document.querySelector('figure.solid-plot[data-solid]')) {
 				import('../lib/solid-viewer').then((m) => m.initSolidViewers());
 			}
+			if (document.querySelector('[data-drill]')) import('../lib/quiz-drill').then((m) => m.initDrill());
 			// pictures of the text open in a viewer where they can be zoomed
 			if (document.querySelector('article.topic img:not([class])')) {
 				import('../lib/image-viewer').then((m) => m.initImageViewer());

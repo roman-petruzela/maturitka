@@ -85,3 +85,16 @@ test('webpSize reads the three WebP header variants', () => {
 	assert.deepEqual(webpSize(ext), { width: 300, height: 200 });
 	assert.equal(webpSize(new Uint8Array(40)), null);
 });
+
+import { parseQuiz, renderQuizHtml } from '../src/lib/markdown/quiz-html.ts';
+
+test('parseQuiz reads header, question and wrapped options', () => {
+	const q = parseQuiz('---\nspravne: B\n---\nOtázka <u>x</u>?\nA) jedna\nB) dvě\n   pokračování');
+	assert.equal(q.spravne, 'B');
+	assert.equal(q.options[1].text, 'dvě pokračování');
+	assert.match(renderQuizHtml(q), /data-answer="B"[\s\S]*<u>x<\/u>/);
+});
+
+test('parseQuiz rejects a key that is not an option', () => {
+	assert.throws(() => parseQuiz('---\nspravne: D\n---\nQ\nA) a\nB) b'), /not one of the options/);
+});
