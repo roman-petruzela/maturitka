@@ -40,6 +40,7 @@ missed and the commands; the details are split by topic into `docs/`.
 - [`docs/markdown-pipeline.md`](docs/markdown-pipeline.md) — The remark/rehype plugins, content markers and the fences that become figures.
 - [`docs/formulas.md`](docs/formulas.md) — Writing formulas in content, the "Klíčové vzorce" rail and the math reference sheet.
 - [`docs/whiteboard.md`](docs/whiteboard.md) — The drawing board under the math pages: coordinates, touch, pen and pictures.
+- [`docs/quiz.md`](docs/quiz.md) — The `uloha` fence, the random drill `/cj/procvicovani/` and the tasks; [`docs/quiz-style.md`](docs/quiz-style.md) — how the tasks are written (original, CERMAT style).
 - [`docs/search.md`](docs/search.md) — The search index and how it is matched.
 - [`docs/frontend.md`](docs/frontend.md) — Styles, client scripts, motion, portraits, the picture viewer, the phone layout, the service worker.
 
